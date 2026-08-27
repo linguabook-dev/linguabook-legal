@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LinguaBook — Delete Your Account</title>
+<title>LinguaBook — Delete your account</title>
 <style>
   :root { color-scheme: light dark; }
   body {
@@ -15,51 +15,65 @@
   h2 { font-size: 1.15rem; margin-top: 32px; }
   .updated { color: #666; font-size: 0.9rem; margin-bottom: 8px; }
   a { color: #2563eb; }
-  ul, ol { padding-left: 22px; }
+  ul { padding-left: 22px; }
   li { margin-bottom: 6px; }
+  ol { padding-left: 22px; }
+  ol li { margin-bottom: 6px; }
+  .warn {
+    border-left: 3px solid #e0a030; padding: 10px 0 10px 14px; margin: 20px 0;
+    background: #fdf7ea;
+  }
   @media (prefers-color-scheme: dark) {
     body { color: #e5e5e5; background: #0f0f1e; }
     .updated { color: #999; }
     a { color: #64b5f6; }
+    .warn { background: #241f14; }
   }
 </style>
 </head>
 <body>
-  <h1>Delete Your Account</h1>
-  <p class="updated">LinguaBook · Last updated: August 2026</p>
+  <h1>Delete your account</h1>
+  <p class="updated">LinguaBook · Developer: NovaGEN Studio · App: com.linguabook.app</p>
 
-  <p>You can delete your LinguaBook account and everything stored with it at any time. There are two ways to do it: from within the app, or by writing to us if you no longer have the app installed.</p>
+  <p>This page explains how to delete your LinguaBook account and the data attached to it, what is erased, and what is kept.</p>
 
-  <h2>1. From the app</h2>
+  <h2>1. Delete it from the app</h2>
+  <p>This is the fastest route, and it takes effect immediately.</p>
   <ol>
     <li>Open LinguaBook.</li>
-    <li>Go to <em>Settings → Backup and sync</em>.</li>
-    <li>Under <em>Account</em>, tap <strong>Delete my account</strong>.</li>
-    <li>Confirm. The deletion takes effect immediately.</li>
+    <li>Go to <em>Settings</em>.</li>
+    <li>Tap the account card at the top of the screen.</li>
+    <li>Tap <em>Delete account</em>.</li>
+    <li>Type the confirmation word shown on screen, then confirm.</li>
   </ol>
-  <p>If you would rather keep your account and only remove what is stored on our servers, use <em>Delete backup</em> instead. It clears your backup and leaves the account in place.</p>
+  <p>Deletion is carried out on our servers as soon as you confirm. You are returned to the sign-in screen.</p>
 
-  <h2>2. Without the app</h2>
-  <p>If LinguaBook is no longer installed, email <a href="mailto:miguel.dasilvagalvao1994@gmail.com?subject=Account%20deletion%20request">miguel.dasilvagalvao1994@gmail.com</a> from the address associated with your account, with “Account deletion request” as the subject.</p>
-  <p>We need the request to come from that address so we can confirm the account is yours. Requests are handled within 30 days, and in practice much sooner.</p>
+  <h2>2. Request deletion without the app</h2>
+  <p>If you no longer have the app installed, you can ask us to delete your account by writing to:</p>
+  <p><strong><a href="mailto:REMPLACER@EXEMPLE.COM">REMPLACER@EXEMPLE.COM</a></strong></p>
+  <p>Send the message from the email address associated with your LinguaBook account, and include the words “delete my account” — this is how we confirm that the request comes from the account holder. We do not ask for any password. We reply within 30 days, and in practice much sooner.</p>
 
   <h2>3. What is deleted</h2>
   <ul>
-    <li>your account and the email address attached to it;</li>
-    <li>the EPUB files you backed up;</li>
-    <li>any custom fonts you imported;</li>
-    <li>your app settings, your library catalogue, and your reading positions.</li>
+    <li>your account itself, and the ability to sign in with it;</li>
+    <li>your online backup: the EPUB files and custom fonts you had backed up;</li>
+    <li>your library catalogue, your app settings and your reading positions as held on our servers;</li>
+    <li>the synchronisation journal for your account;</li>
+    <li>the purchase tokens that identified your account.</li>
   </ul>
-  <p>This is permanent. None of it can be restored afterwards, by you or by us.</p>
+  <p>All of this is removed at once. None of it is retained in a recoverable form, and there is no grace period during which the account could be restored.</p>
 
   <h2>4. What is not deleted</h2>
   <ul>
-    <li><strong>The books and settings on your device.</strong> They are yours and they stay where they are. To remove them, uninstall the app.</li>
-    <li><strong>Your subscription.</strong> It continues, and is cancelled from the Play Store under <em>Subscriptions</em>. Deleting your account does not cancel it.</li>
-    <li><strong>Purchase records.</strong> We keep these for as long as accounting obligations require, with no link to the account you deleted.</li>
+    <li><strong>The books stored on your phone.</strong> Those files are yours and remain on your device. If you later create a new account, they are attached to it.</li>
+    <li><strong>Records of a purchase.</strong> These are kept for as long as needed to honour that purchase and to meet accounting obligations, as set out in the <a href="privacy.html">Privacy Policy</a>. They no longer identify an active account.</li>
   </ul>
 
-  <h2>5. More information</h2>
-  <p>See our <a href="privacy.html">Privacy Policy</a> for what we collect and why, and our <a href="terms.html">Terms of Use</a> for the terms of the service.</p>
+  <div class="warn">
+    <p><strong>Deleting your account does not cancel your subscription.</strong> A subscription belongs to the Google Play account that paid for it, and only the Play Store can cancel it: open the Play Store, tap your profile picture, then <em>Payments &amp; subscriptions → Subscriptions</em>. Cancel there <em>before</em> deleting your account, otherwise you will continue to be charged.</p>
+  </div>
+
+  <h2>5. Related</h2>
+  <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
 </body>
 </html>
